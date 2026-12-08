@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="380" viewBox="0 0 590 380" role="img" aria-label="Lolacat&gt;&lt; — bilingual digital restaurant menu with QR access and admin studio">
+<title>Lolacat&gt;&lt; — bilingual digital restaurant menu with QR access and admin studio</title>
+<defs><clipPath id="pv"><path d="M10 200 V34 Q10 10 34 10 H556 Q580 10 580 34 V200 Z"/></clipPath><pattern id="xo" width="44" height="34" patternUnits="userSpaceOnUse"><text x="4" y="20" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="800" fill="#FFD1E6">&gt;&lt;</text></pattern>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="140%">
+    <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#FF4F9A" flood-opacity=".18"/>
+  </filter>
+</defs>
+<style>
+  .sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace} .serif{font-family:Georgia, 'Times New Roman', serif}
+  .fb{transform-box:fill-box;transform-origin:center}
+  .lg-l{animation:lgL 3.6s cubic-bezier(.5,0,.3,1) infinite;transform-box:fill-box;transform-origin:center}
+  .lg-r{animation:lgR 3.6s cubic-bezier(.5,0,.3,1) infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes lgL{0%,55%,100%{transform:translateX(0) scaleY(1)}65%{transform:translateX(6px) scaleY(.55)}75%{transform:translateX(-2px) scaleY(1.06)}85%{transform:translateX(0) scaleY(1)}}
+  @keyframes lgR{0%,55%,100%{transform:translateX(0) scaleY(1)}65%{transform:translateX(-6px) scaleY(.55)}75%{transform:translateX(2px) scaleY(1.06)}85%{transform:translateX(0) scaleY(1)}}
+  @keyframes twinkle{0%,100%{opacity:.15;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+  @keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.45}}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.85)}}
+  @keyframes rise{from{opacity:0;transform:translateY(22px)}}
+  @keyframes shine{0%,70%{transform:translateX(-260px) skewX(-20deg)}100%{transform:translateX(1400px) skewX(-20deg)}}
+  @media (prefers-reduced-motion: reduce){*{animation:none !important}}
+
+    .live{animation:pulse 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    .in{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+    
+    .cat{animation:bob 3s ease-in-out infinite}
+    .earL{animation:twL 4s ease-in-out infinite;transform-box:fill-box;transform-origin:70% 100%}
+    .earR{animation:twR 4s ease-in-out 1.3s infinite;transform-box:fill-box;transform-origin:30% 100%}
+    @keyframes twL{0%,80%,100%{transform:rotate(0)}85%{transform:rotate(-14deg)}90%{transform:rotate(4deg)}}
+    @keyframes twR{0%,80%,100%{transform:rotate(0)}85%{transform:rotate(14deg)}90%{transform:rotate(-4deg)}}
+    .eyes{animation:squint 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes squint{0%,60%,100%{transform:scale(1)}68%{transform:scaleX(.82) scaleY(.6)}76%{transform:scale(1)}}
+    .qb{animation:qb 3s steps(1) infinite}
+    @keyframes qb{50%{opacity:.15}}</style>
+
+  <g class="in">
+  <rect x="10" y="10" width="570" height="356" rx="24" fill="#fff" stroke="#FFD1E6" stroke-width="2" filter="url(#shadow)"/>
+  <g clip-path="url(#pv)">
+    <rect x="0" y="0" width="590" height="210" fill="#FFE6F1"/>
+    <rect x="0" y="0" width="590" height="210" fill="url(#xo)"/>
+    <text class="sans" x="40" y="100" font-size="42" font-weight="800" fill="#3D0B27" letter-spacing="-1">Lolacat<tspan fill="#FF4F9A">&gt;&lt;</tspan></text>
+    <text class="sans" x="42" y="132" font-size="16" font-weight="600" fill="#C21E66">japanese sushi &amp; noodles</text>
+    <text class="sans" x="42" y="162" font-size="13" fill="#6B3A55">QR menu · EN / AR · admin studio</text>
+    <g transform="translate(405 122) scale(.95)"><g class="cat">
+      <g class="earL"><path d="M-60 -24 L-50 -80 L-16 -52 Z" fill="#fff" stroke="#FF4F9A" stroke-width="4" stroke-linejoin="round"/><path d="M-50 -38 L-46 -64 L-30 -50 Z" fill="#FFB3D6"/></g>
+      <g class="earR"><path d="M60 -24 L50 -80 L16 -52 Z" fill="#fff" stroke="#FF4F9A" stroke-width="4" stroke-linejoin="round"/><path d="M50 -38 L46 -64 L30 -50 Z" fill="#FFB3D6"/></g>
+      <ellipse cx="0" cy="0" rx="72" ry="58" fill="#fff" stroke="#FF4F9A" stroke-width="4"/>
+      <g class="eyes">
+        <path d="M-38 -16 L-24 -6 L-38 4" fill="none" stroke="#3D0B27" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M38 -16 L24 -6 L38 4" fill="none" stroke="#3D0B27" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <ellipse cx="-46" cy="16" rx="11" ry="6" fill="#FFB3D6" opacity=".8"/><ellipse cx="46" cy="16" rx="11" ry="6" fill="#FFB3D6" opacity=".8"/>
+      <path d="M-9 12 Q-4.5 19 0 12 Q4.5 19 9 12" fill="none" stroke="#3D0B27" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-62 6 L-92 0 M-62 14 L-92 16 M62 6 L92 0 M62 14 L92 16" stroke="#FF7DB8" stroke-width="2.5" stroke-linecap="round"/>
+    </g></g>
+    <rect class="" x="506" y="140" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-1.5s"/><rect class="" x="513" y="140" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-1.6s"/><rect class="qb" x="520" y="140" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-1.8s"/><rect class="qb" x="527" y="140" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-1.6s"/><rect class="" x="534" y="140" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-0.2s"/><rect class="" x="541" y="140" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-1.6s"/><rect class="" x="506" y="147" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-1.8s"/><rect class="" x="513" y="147" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-1.4s"/><rect class="qb" x="520" y="147" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-2.5s"/><rect class="" x="534" y="147" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-2s"/><rect class="" x="541" y="147" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-2s"/><rect class="qb" x="541" y="154" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-0.4s"/><rect class="qb" x="506" y="161" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-1.7s"/><rect class="qb" x="520" y="161" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-2.4s"/><rect class="qb" x="527" y="161" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-1s"/><rect class="qb" x="534" y="161" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-0.8s"/><rect class="" x="506" y="168" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-2.2s"/><rect class="" x="513" y="168" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-2.9s"/><rect class="qb" x="534" y="168" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-1s"/><rect class="qb" x="541" y="168" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-1.7s"/><rect class="" x="506" y="175" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-2.5s"/><rect class="" x="513" y="175" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-0.4s"/><rect class="qb" x="520" y="175" width="6" height="6" rx="1" fill="#E8367F" style="animation-delay:-2.5s"/></g>
+  <line x1="10" y1="200" x2="580" y2="200" stroke="#FFD1E6" stroke-width="1.5"/>
+  <rect x="472" y="26" width="92" height="30" rx="15" fill="#fff" opacity=".95"/>
+  <circle class="live" cx="490" cy="41" r="5" fill="#FF4F9A"/>
+  <text class="sans" x="502" y="46" font-size="13" font-weight="800" fill="#3D0B27">live  ↗</text>
+  <text class="sans" x="34" y="240" font-size="24" font-weight="800" fill="#3D0B27">Lolacat&gt;&lt;</text>
+  <rect x="450" y="221" width="106" height="26" rx="13" fill="#FFF5FA" stroke="#FFD1E6"/>
+  <text class="sans" x="503" y="238" font-size="12" font-weight="700" fill="#E8367F" text-anchor="middle">digital menu</text>
+  <text class="sans" x="34" y="270" font-size="15" fill="#6B3A55">QR-powered bilingual menu with search &amp; dietary filters,</text><text class="sans" x="34" y="291" font-size="15" fill="#6B3A55">plus an admin studio for dishes, settings &amp; QR prints.</text>
+  
+    <g class="fb" style="animation:pop .7s cubic-bezier(.34,1.56,.64,1) 0.5s both">
+      <rect x="34" y="318" width="54" height="28" rx="14" fill="#FFE6F1" stroke="#FFD1E6" stroke-width="1.5"/>
+      <text class="sans" x="61" y="336.32" font-size="12" font-weight="600" fill="#C21E66" text-anchor="middle">React</text>
+    </g>
+    <g class="fb" style="animation:pop .7s cubic-bezier(.34,1.56,.64,1) 0.6s both">
+      <rect x="94" y="318" width="88" height="28" rx="14" fill="#FFE6F1" stroke="#FFD1E6" stroke-width="1.5"/>
+      <text class="sans" x="138" y="336.32" font-size="12" font-weight="600" fill="#C21E66" text-anchor="middle">TypeScript</text>
+    </g>
+    <g class="fb" style="animation:pop .7s cubic-bezier(.34,1.56,.64,1) 0.6s both">
+      <rect x="188" y="318" width="75" height="28" rx="14" fill="#FFE6F1" stroke="#FFD1E6" stroke-width="1.5"/>
+      <text class="sans" x="225.5" y="336.32" font-size="12" font-weight="600" fill="#C21E66" text-anchor="middle">Tailwind</text>
+    </g>
+    <g class="fb" style="animation:pop .7s cubic-bezier(.34,1.56,.64,1) 0.7s both">
+      <rect x="269" y="318" width="54" height="28" rx="14" fill="#FFE6F1" stroke="#FFD1E6" stroke-width="1.5"/>
+      <text class="sans" x="296" y="336.32" font-size="12" font-weight="600" fill="#C21E66" text-anchor="middle">Redux</text>
+    </g>
+    <g class="fb" style="animation:pop .7s cubic-bezier(.34,1.56,.64,1) 0.7s both">
+      <rect x="329" y="318" width="47" height="28" rx="14" fill="#FFE6F1" stroke="#FFD1E6" stroke-width="1.5"/>
+      <text class="sans" x="352.5" y="336.32" font-size="12" font-weight="600" fill="#C21E66" text-anchor="middle">i18n</text>
+    </g>
+  </g>
+</svg>

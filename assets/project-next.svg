@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="380" viewBox="0 0 590 380" role="img" aria-label="Next project loading">
+<title>Next project loading</title>
+<defs>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="140%">
+    <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#FF4F9A" flood-opacity=".18"/>
+  </filter>
+</defs>
+<style>
+  .sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace} .serif{font-family:Georgia, 'Times New Roman', serif}
+  .fb{transform-box:fill-box;transform-origin:center}
+  .lg-l{animation:lgL 3.6s cubic-bezier(.5,0,.3,1) infinite;transform-box:fill-box;transform-origin:center}
+  .lg-r{animation:lgR 3.6s cubic-bezier(.5,0,.3,1) infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes lgL{0%,55%,100%{transform:translateX(0) scaleY(1)}65%{transform:translateX(6px) scaleY(.55)}75%{transform:translateX(-2px) scaleY(1.06)}85%{transform:translateX(0) scaleY(1)}}
+  @keyframes lgR{0%,55%,100%{transform:translateX(0) scaleY(1)}65%{transform:translateX(-6px) scaleY(.55)}75%{transform:translateX(2px) scaleY(1.06)}85%{transform:translateX(0) scaleY(1)}}
+  @keyframes twinkle{0%,100%{opacity:.15;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+  @keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.45}}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.85)}}
+  @keyframes rise{from{opacity:0;transform:translateY(22px)}}
+  @keyframes shine{0%,70%{transform:translateX(-260px) skewX(-20deg)}100%{transform:translateX(1400px) skewX(-20deg)}}
+  @media (prefers-reduced-motion: reduce){*{animation:none !important}}
+
+    .dash{animation:dash 1.2s linear infinite}
+    @keyframes dash{to{stroke-dashoffset:-36}}
+    .bar{transform-box:fill-box;transform-origin:left center;animation:load 2.8s cubic-bezier(.6,0,.3,1) infinite}
+    @keyframes load{0%{transform:scaleX(.05)}70%,100%{transform:scaleX(1)}}
+    .in{animation:rise .8s cubic-bezier(.2,.8,.2,1) .2s both}</style>
+
+  <g class="in">
+  <rect class="dash" x="12" y="12" width="566" height="352" rx="24" fill="#FFF9FC" stroke="#FFB3D6" stroke-width="2.5" stroke-dasharray="20 16"/>
+  <circle cx="295" cy="140" r="78" fill="#FFE6F1"/>
+  
+<g transform="translate(295 140) scale(1.25)">
+  <path class="lg-l" style="animation-delay:0s" d="M-42 -26 L-16 0 L-42 26" fill="none" stroke="#FF4F9A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="lg-r" style="animation-delay:0s" d="M42 -26 L16 0 L42 26" fill="none" stroke="#FF4F9A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+  
+<path class="fb" style="animation:twinkle 2.4s ease-in-out 0s infinite"
+  d="M377 68 Q377 78 387 78 Q377 78 377 88 Q377 78 367 78 Q377 78 377 68Z" fill="#FF7DB8"/>
+  
+<path class="fb" style="animation:twinkle 3s ease-in-out 1s infinite"
+  d="M205 189 Q205 196 212 196 Q205 196 205 203 Q205 196 198 196 Q205 196 205 189Z" fill="#FFB3D6"/>
+  <text class="sans" x="295" y="258" font-size="24" font-weight="800" fill="#3D0B27" text-anchor="middle">next project loading…</text>
+  <text class="sans" x="295" y="286" font-size="15" fill="#6B3A55" text-anchor="middle">something soft, bilingual &amp; animated is cooking</text>
+  <rect x="175" y="310" width="240" height="10" rx="5" fill="#FFE6F1"/>
+  <rect class="bar" x="175" y="310" width="240" height="10" rx="5" fill="#FF4F9A"/>
+  </g>
+</svg>

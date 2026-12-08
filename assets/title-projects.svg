@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="featured work">
+<title>featured work</title>
+<defs>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="140%">
+    <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#FF4F9A" flood-opacity=".18"/>
+  </filter>
+</defs>
+<style>
+  .sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace} .serif{font-family:Georgia, 'Times New Roman', serif}
+  .fb{transform-box:fill-box;transform-origin:center}
+  .lg-l{animation:lgL 3.6s cubic-bezier(.5,0,.3,1) infinite;transform-box:fill-box;transform-origin:center}
+  .lg-r{animation:lgR 3.6s cubic-bezier(.5,0,.3,1) infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes lgL{0%,55%,100%{transform:translateX(0) scaleY(1)}65%{transform:translateX(6px) scaleY(.55)}75%{transform:translateX(-2px) scaleY(1.06)}85%{transform:translateX(0) scaleY(1)}}
+  @keyframes lgR{0%,55%,100%{transform:translateX(0) scaleY(1)}65%{transform:translateX(-6px) scaleY(.55)}75%{transform:translateX(2px) scaleY(1.06)}85%{transform:translateX(0) scaleY(1)}}
+  @keyframes twinkle{0%,100%{opacity:.15;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+  @keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.45}}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.85)}}
+  @keyframes rise{from{opacity:0;transform:translateY(22px)}}
+  @keyframes shine{0%,70%{transform:translateX(-260px) skewX(-20deg)}100%{transform:translateX(1400px) skewX(-20deg)}}
+  @media (prefers-reduced-motion: reduce){*{animation:none !important}}
+
+    .tl{animation:inL 3.6s ease-in-out infinite} .tr{animation:inR 3.6s ease-in-out infinite}
+    @keyframes inL{0%,100%{transform:translateX(0)}50%{transform:translateX(10px)}}
+    @keyframes inR{0%,100%{transform:translateX(0)}50%{transform:translateX(-10px)}}</style>
+
+  <g class="tl"><path d="M419.3 34 L437.3 52 L419.3 70" fill="none" stroke="#FF4F9A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="tr"><path d="M780.7 34 L762.7 52 L780.7 70" fill="none" stroke="#FF4F9A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text class="sans" x="600" y="65" font-size="36" font-weight="800" fill="#FF4F9A" text-anchor="middle" letter-spacing="-.5">featured work</text>
+  <text class="sans" x="600" y="98" font-size="15" fill="#E8367F" text-anchor="middle">click a card to open the live site</text>
+</svg>

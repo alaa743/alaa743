@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-label="A'laa Hany — Frontend Developer">
+<title>A'laa Hany — Frontend Developer</title>
+<defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E8367F"/><stop offset=".5" stop-color="#FF4F9A"/><stop offset="1" stop-color="#FFB3D6"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF7DB8"/><stop offset="1" stop-color="#FFD1E6"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="390" rx="30"/></clipPath>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#fff" opacity=".22"/></pattern>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="140%">
+    <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#FF4F9A" flood-opacity=".18"/>
+  </filter>
+</defs>
+<style>
+  .sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace} .serif{font-family:Georgia, 'Times New Roman', serif}
+  .fb{transform-box:fill-box;transform-origin:center}
+  .lg-l{animation:lgL 3.6s cubic-bezier(.5,0,.3,1) infinite;transform-box:fill-box;transform-origin:center}
+  .lg-r{animation:lgR 3.6s cubic-bezier(.5,0,.3,1) infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes lgL{0%,55%,100%{transform:translateX(0) scaleY(1)}65%{transform:translateX(6px) scaleY(.55)}75%{transform:translateX(-2px) scaleY(1.06)}85%{transform:translateX(0) scaleY(1)}}
+  @keyframes lgR{0%,55%,100%{transform:translateX(0) scaleY(1)}65%{transform:translateX(-6px) scaleY(.55)}75%{transform:translateX(2px) scaleY(1.06)}85%{transform:translateX(0) scaleY(1)}}
+  @keyframes twinkle{0%,100%{opacity:.15;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+  @keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.45}}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.85)}}
+  @keyframes rise{from{opacity:0;transform:translateY(22px)}}
+  @keyframes shine{0%,70%{transform:translateX(-260px) skewX(-20deg)}100%{transform:translateX(1400px) skewX(-20deg)}}
+  @media (prefers-reduced-motion: reduce){*{animation:none !important}}
+
+    .fl{opacity:.25;transform-box:fill-box;transform-origin:center;animation:floatUp 10s linear infinite}
+    @keyframes floatUp{0%{opacity:0;transform:translateY(30px) rotate(-10deg)}20%,80%{opacity:.32}100%{opacity:0;transform:translateY(-120px) rotate(12deg)}}
+    .blob{animation:drift 14s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(30px,-20px) scale(1.12)}}
+    .sub{opacity:0;animation:cycle 12s ease-in-out infinite both}
+    .sub0{opacity:1}
+    @keyframes cycle{0%{opacity:0;transform:translateY(14px)}4%,22%{opacity:1;transform:translateY(0)}26%,100%{opacity:0;transform:translateY(-14px)}}
+    .tile{animation:tilt 6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes tilt{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg) translateY(-6px)}}
+    .wave{animation:wave 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:70% 80%}
+    @keyframes wave{0%,60%,100%{transform:rotate(0)}10%,30%{transform:rotate(16deg)}20%,40%{transform:rotate(-8deg)}}
+    .win{animation:bob 5s ease-in-out infinite}
+    .cursor{transform:translate(230px,150px);animation:cur 4s cubic-bezier(.6,0,.3,1) infinite}
+    @keyframes cur{0%,100%{transform:translate(230px,150px)}40%,60%{transform:translate(70px,192px)}}
+    .btn{transform-box:fill-box;transform-origin:center;animation:press 4s ease-in-out infinite}
+    @keyframes press{0%,42%,58%,100%{transform:scale(1);fill:#FF4F9A}48%{transform:scale(.9);fill:#C21E66}}
+    .rip{transform-box:fill-box;transform-origin:center;opacity:0;animation:rip 4s ease-out infinite}
+    @keyframes rip{0%,45%{opacity:0;transform:scale(.4)}50%{opacity:.7}75%,100%{opacity:0;transform:scale(2.4)}}
+  </style>
+
+<g clip-path="url(#clip)">
+  <rect width="1200" height="390" fill="url(#bg)"/>
+  <rect width="1200" height="390" fill="url(#dots)"/>
+  <circle class="blob" cx="1050" cy="40" r="170" fill="#fff" opacity=".12"/>
+  <circle class="blob" cx="140" cy="380" r="140" fill="#fff" opacity=".1" style="animation-delay:-6s"/>
+  <text class="sans fl" x="43.3" y="146.1" font-size="39.4" font-weight="800" fill="#fff"
+      style="animation-duration:11.9s;animation-delay:-7.3s">&gt;&lt;</text><text class="sans fl" x="207.8" y="328.7" font-size="27.5" font-weight="800" fill="#fff"
+      style="animation-duration:8.4s;animation-delay:-5.2s">&gt;&lt;</text><text class="sans fl" x="1144.9" y="194.4" font-size="36.8" font-weight="800" fill="#fff"
+      style="animation-duration:8.3s;animation-delay:-2s">&gt;&lt;</text><text class="sans fl" x="206.3" y="205.6" font-size="28.2" font-weight="800" fill="#fff"
+      style="animation-duration:12.3s;animation-delay:-1s">&gt;&lt;</text><text class="sans fl" x="1070.8" y="274" font-size="30.2" font-weight="800" fill="#fff"
+      style="animation-duration:11.8s;animation-delay:-13.5s">&gt;&lt;</text><text class="sans fl" x="741.8" y="369.5" font-size="35.5" font-weight="800" fill="#fff"
+      style="animation-duration:7.3s;animation-delay:-2.4s">&gt;&lt;</text><text class="sans fl" x="130.4" y="329.7" font-size="23.6" font-weight="800" fill="#fff"
+      style="animation-duration:10s;animation-delay:-6.6s">&gt;&lt;</text><text class="sans fl" x="1108.7" y="312.9" font-size="31.9" font-weight="800" fill="#fff"
+      style="animation-duration:9.3s;animation-delay:-5s">&gt;&lt;</text><text class="sans fl" x="188.2" y="164.7" font-size="37.7" font-weight="800" fill="#fff"
+      style="animation-duration:9.3s;animation-delay:-2.7s">&gt;&lt;</text><text class="sans fl" x="810" y="369.6" font-size="28.2" font-weight="800" fill="#fff"
+      style="animation-duration:12.8s;animation-delay:-9.2s">&gt;&lt;</text><text class="sans fl" x="1078.7" y="160.4" font-size="27.8" font-weight="800" fill="#fff"
+      style="animation-duration:11.5s;animation-delay:-12.5s">&gt;&lt;</text><text class="sans fl" x="1125" y="347.9" font-size="29.5" font-weight="800" fill="#fff"
+      style="animation-duration:13.7s;animation-delay:-13.5s">&gt;&lt;</text>
+
+  <!-- logo tile -->
+  <g class="tile">
+    <rect x="70" y="105" width="180" height="180" rx="48" fill="#fff" filter="url(#shadow)"/>
+    
+<g transform="translate(160 195) scale(1.45)">
+  <path class="lg-l" style="animation-delay:0s" d="M-42 -26 L-16 0 L-42 26" fill="none" stroke="#FF4F9A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="lg-r" style="animation-delay:0s" d="M42 -26 L16 0 L42 26" fill="none" stroke="#FF4F9A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+  </g>
+  
+<path class="fb" style="animation:twinkle 2.6s ease-in-out 0s infinite"
+  d="M262 100 Q262 112 274 112 Q262 112 262 124 Q262 112 250 112 Q262 112 262 100Z" fill="#fff"/>
+  
+<path class="fb" style="animation:twinkle 3.2s ease-in-out 1.2s infinite"
+  d="M58 281 Q58 290 67 290 Q58 290 58 299 Q58 290 49 290 Q58 290 58 281Z" fill="#fff"/>
+  
+<path class="fb" style="animation:twinkle 2.2s ease-in-out 0.6s infinite"
+  d="M246 293 Q246 300 253 300 Q246 300 246 307 Q246 300 239 300 Q246 300 246 293Z" fill="#fff"/>
+
+  <!-- intro -->
+  <rect x="288" y="106" width="154" height="34" rx="17" fill="#fff" opacity=".22"/>
+  <text class="sans" x="365" y="129" font-size="17" font-weight="600" fill="#fff" text-anchor="middle">hi there, i'm</text>
+  <text class="wave" x="450" y="132" font-size="26">👋</text>
+  <text class="sans" x="290" y="216" font-size="74" font-weight="800" fill="#C21E66" opacity=".35" letter-spacing="-1">A’laa Hany</text>
+  <text class="sans" x="286" y="211" font-size="74" font-weight="800" fill="#fff" letter-spacing="-1">A’laa Hany</text>
+  <text class="sans" x="290" y="266" font-size="26" font-weight="800" fill="#fff">›</text>
+  
+    <text class="sans sub sub0" x="318" y="266" font-size="26" font-weight="600" fill="#fff" style="animation-delay:0s">Frontend Developer</text>
+    <text class="sans sub" x="318" y="266" font-size="26" font-weight="600" fill="#fff" style="animation-delay:3s">React · TypeScript · Tailwind</text>
+    <text class="sans sub" x="318" y="266" font-size="26" font-weight="600" fill="#fff" style="animation-delay:6s">motion &amp; micro-interactions</text>
+    <text class="sans sub" x="318" y="266" font-size="26" font-weight="600" fill="#fff" style="animation-delay:9s">bilingual UIs — EN ⇄ عربي</text>
+  <text class="sans" x="290" y="318" font-size="17" fill="#fff" opacity=".92">Cairo, Egypt  ·  soft UIs, smooth motion &amp; clean code</text>
+
+  <!-- browser window mock -->
+  <g transform="translate(850 88)">
+    <g class="win">
+      <rect x="34" y="24" width="290" height="210" rx="18" fill="#fff" opacity=".3" transform="rotate(6 179 129)"/>
+      <rect width="290" height="214" rx="18" fill="#fff" filter="url(#shadow)"/>
+      <circle cx="20" cy="20" r="5" fill="#FF4F9A"/><circle cx="36" cy="20" r="5" fill="#FF7DB8"/><circle cx="52" cy="20" r="5" fill="#FFB3D6"/>
+      <rect x="72" y="12" width="196" height="16" rx="8" fill="#FFF5FA"/>
+      <text class="mono" x="84" y="24" font-size="9.5" fill="#FF7DB8">alaa743.github.io</text>
+      <rect x="18" y="40" width="254" height="74" rx="12" fill="url(#hero)"/>
+      
+<g transform="translate(145 77) scale(0.5)">
+  <path class="lg-l" style="animation-delay:0.4s" d="M-42 -26 L-16 0 L-42 26" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="lg-r" style="animation-delay:0.4s" d="M42 -26 L16 0 L42 26" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+      <rect x="18" y="126" width="150" height="10" rx="5" fill="#FFE6F1"/>
+      <rect x="18" y="144" width="120" height="10" rx="5" fill="#FFE6F1"/>
+      <rect x="184" y="126" width="88" height="66" rx="10" fill="#FFF5FA" stroke="#FFD1E6"/>
+      <circle cx="228" cy="159" r="14" fill="#FFD1E6"/>
+      <circle class="rip" cx="63" cy="192" r="14" fill="#FFB3D6"/>
+      <rect class="btn" x="18" y="180" width="90" height="24" rx="12" fill="#FF4F9A"/>
+      <text class="sans" x="63" y="196" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">say hi &gt;&lt;</text>
+      <path class="cursor" d="M0 0 L0 19 L5 14 L9 23 L13 21 L9 12 L16 12 Z" fill="#3D0B27" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/>
+    </g>
+  </g>
+</g>
+</svg>

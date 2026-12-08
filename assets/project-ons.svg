@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="380" viewBox="0 0 590 380" role="img" aria-label="ONS | أُنس — bilingual wedding venue discovery and booking platform">
+<title>ONS | أُنس — bilingual wedding venue discovery and booking platform</title>
+<defs><clipPath id="pv"><path d="M10 200 V34 Q10 10 34 10 H556 Q580 10 580 34 V200 Z"/></clipPath><linearGradient id="onsbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE6F1"/><stop offset=".55" stop-color="#FFF8FB"/><stop offset="1" stop-color="#FFD1E6"/></linearGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="140%">
+    <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#FF4F9A" flood-opacity=".18"/>
+  </filter>
+</defs>
+<style>
+  .sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace} .serif{font-family:Georgia, 'Times New Roman', serif}
+  .fb{transform-box:fill-box;transform-origin:center}
+  .lg-l{animation:lgL 3.6s cubic-bezier(.5,0,.3,1) infinite;transform-box:fill-box;transform-origin:center}
+  .lg-r{animation:lgR 3.6s cubic-bezier(.5,0,.3,1) infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes lgL{0%,55%,100%{transform:translateX(0) scaleY(1)}65%{transform:translateX(6px) scaleY(.55)}75%{transform:translateX(-2px) scaleY(1.06)}85%{transform:translateX(0) scaleY(1)}}
+  @keyframes lgR{0%,55%,100%{transform:translateX(0) scaleY(1)}65%{transform:translateX(-6px) scaleY(.55)}75%{transform:translateX(2px) scaleY(1.06)}85%{transform:translateX(0) scaleY(1)}}
+  @keyframes twinkle{0%,100%{opacity:.15;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+  @keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.45}}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.85)}}
+  @keyframes rise{from{opacity:0;transform:translateY(22px)}}
+  @keyframes shine{0%,70%{transform:translateX(-260px) skewX(-20deg)}100%{transform:translateX(1400px) skewX(-20deg)}}
+  @media (prefers-reduced-motion: reduce){*{animation:none !important}}
+
+    .live{animation:pulse 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    .in{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+    
+    .petal{transform-box:fill-box;transform-origin:center;animation:fall 9s linear infinite}
+    @keyframes fall{from{transform:translate(-20px,-120px) rotate(0)}to{transform:translate(40px,230px) rotate(320deg)}}
+    .rock{animation:rock 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes rock{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg) translateY(-4px)}}</style>
+
+  <g class="in">
+  <rect x="10" y="10" width="570" height="356" rx="24" fill="#fff" stroke="#FFD1E6" stroke-width="2" filter="url(#shadow)"/>
+  <g clip-path="url(#pv)">
+    <rect x="0" y="0" width="590" height="210" fill="url(#onsbg)"/>
+    <ellipse class="petal" cx="416.1" cy="26.6" rx="5.4" ry="8.3" fill="#FFB3D6"
+      style="animation-duration:10.6s;animation-delay:-5.8s"/><ellipse class="petal" cx="287.7" cy="47.5" rx="4.8" ry="10.2" fill="#FFD1E6"
+      style="animation-duration:7.2s;animation-delay:-1s"/><ellipse class="petal" cx="412.6" cy="101" rx="6.4" ry="11.5" fill="#fff"
+      style="animation-duration:7.9s;animation-delay:-8.3s"/><ellipse class="petal" cx="177.7" cy="134.3" rx="5.6" ry="11.3" fill="#FF7DB8"
+      style="animation-duration:9.2s;animation-delay:-0.1s"/><ellipse class="petal" cx="502.5" cy="72.8" rx="6.8" ry="11.1" fill="#FFB3D6"
+      style="animation-duration:8.5s;animation-delay:-8.6s"/><ellipse class="petal" cx="104.9" cy="82.5" rx="6.2" ry="8" fill="#FFD1E6"
+      style="animation-duration:6.1s;animation-delay:-5.7s"/><ellipse class="petal" cx="494.7" cy="122.5" rx="6" ry="11.1" fill="#fff"
+      style="animation-duration:9.5s;animation-delay:-7s"/><ellipse class="petal" cx="59" cy="83.3" rx="5.6" ry="11.4" fill="#FF7DB8"
+      style="animation-duration:8.5s;animation-delay:-5.6s"/><ellipse class="petal" cx="293.2" cy="117" rx="6.3" ry="11.4" fill="#FFB3D6"
+      style="animation-duration:10s;animation-delay:-4.5s"/><ellipse class="petal" cx="398.9" cy="139" rx="5.4" ry="11.9" fill="#FFD1E6"
+      style="animation-duration:11.3s;animation-delay:-8.6s"/><ellipse class="petal" cx="392.4" cy="181.9" rx="6.3" ry="8.2" fill="#fff"
+      style="animation-duration:6.4s;animation-delay:-6.5s"/><ellipse class="petal" cx="496" cy="78.6" rx="5.6" ry="9.2" fill="#FF7DB8"
+      style="animation-duration:8.8s;animation-delay:-6.6s"/><ellipse class="petal" cx="337.8" cy="86.5" rx="6.3" ry="8.7" fill="#FFB3D6"
+      style="animation-duration:11.7s;animation-delay:-7.7s"/><ellipse class="petal" cx="432.9" cy="150.9" rx="4.2" ry="9.6" fill="#FFD1E6"
+      style="animation-duration:6.9s;animation-delay:-8.3s"/><ellipse class="petal" cx="445.7" cy="125.6" rx="7" ry="12" fill="#fff"
+      style="animation-duration:11.9s;animation-delay:-7s"/><ellipse class="petal" cx="507.6" cy="181.6" rx="6.4" ry="9.3" fill="#FF7DB8"
+      style="animation-duration:9.8s;animation-delay:-11.3s"/>
+    <text class="sans" x="40" y="112" font-size="64" font-weight="700" fill="#E8367F">أُنس</text>
+    <text class="serif" x="42" y="152" font-size="19" font-style="italic" fill="#C21E66">bloom into your forever</text>
+    <g class="rock">
+      <circle cx="405" cy="118" r="40" fill="none" stroke="#FF4F9A" stroke-width="7"/>
+      <circle cx="455" cy="118" r="40" fill="none" stroke="#FFB3D6" stroke-width="7"/>
+      <path d="M440.6 80.6 A40 40 0 0 1 444 156.6" fill="none" stroke="#FF4F9A" stroke-width="7"/>
+      <path d="M405 66 l10 -12 h14 l-10 12 Z M405 66 l-10 -12 h-14 l10 12 Z M405 66 l-14 -12 l14 -10 l14 10 Z" fill="#fff" stroke="#FF4F9A" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+    
+<path class="fb" style="animation:twinkle 2.2s ease-in-out 0s infinite"
+  d="M380 44 Q380 52 388 52 Q380 52 380 60 Q380 52 372 52 Q380 52 380 44Z" fill="#fff"/>
+    
+<path class="fb" style="animation:twinkle 2.8s ease-in-out 0.8s infinite"
+  d="M492 64 Q492 70 498 70 Q492 70 492 76 Q492 70 486 70 Q492 70 492 64Z" fill="#FF7DB8"/>
+    
+<path class="fb" style="animation:twinkle 3.1s ease-in-out 1.4s infinite"
+  d="M330 154 Q330 160 336 160 Q330 160 330 166 Q330 160 324 160 Q330 160 330 154Z" fill="#fff"/></g>
+  <line x1="10" y1="200" x2="580" y2="200" stroke="#FFD1E6" stroke-width="1.5"/>
+  <rect x="472" y="26" width="92" height="30" rx="15" fill="#fff" opacity=".95"/>
+  <circle class="live" cx="490" cy="41" r="5" fill="#FF4F9A"/>
+  <text class="sans" x="502" y="46" font-size="13" font-weight="800" fill="#3D0B27">live  ↗</text>
+  <text class="sans" x="34" y="240" font-size="24" font-weight="800" fill="#3D0B27">ONS | أُنس</text>
+  <rect x="423" y="221" width="133" height="26" rx="13" fill="#FFF5FA" stroke="#FFD1E6"/>
+  <text class="sans" x="489.5" y="238" font-size="12" font-weight="700" fill="#E8367F" text-anchor="middle">wedding platform</text>
+  <text class="sans" x="34" y="270" font-size="15" fill="#6B3A55">Bilingual venue discovery &amp; booking with immersive</text><text class="sans" x="34" y="291" font-size="15" fill="#6B3A55">animations, RTL/LTR support and personal invitations.</text>
+  
+    <g class="fb" style="animation:pop .7s cubic-bezier(.34,1.56,.64,1) 0.5s both">
+      <rect x="34" y="318" width="54" height="28" rx="14" fill="#FFE6F1" stroke="#FFD1E6" stroke-width="1.5"/>
+      <text class="sans" x="61" y="336.32" font-size="12" font-weight="600" fill="#C21E66" text-anchor="middle">React</text>
+    </g>
+    <g class="fb" style="animation:pop .7s cubic-bezier(.34,1.56,.64,1) 0.6s both">
+      <rect x="94" y="318" width="88" height="28" rx="14" fill="#FFE6F1" stroke="#FFD1E6" stroke-width="1.5"/>
+      <text class="sans" x="138" y="336.32" font-size="12" font-weight="600" fill="#C21E66" text-anchor="middle">TypeScript</text>
+    </g>
+    <g class="fb" style="animation:pop .7s cubic-bezier(.34,1.56,.64,1) 0.6s both">
+      <rect x="188" y="318" width="75" height="28" rx="14" fill="#FFE6F1" stroke="#FFD1E6" stroke-width="1.5"/>
+      <text class="sans" x="225.5" y="336.32" font-size="12" font-weight="600" fill="#C21E66" text-anchor="middle">Tailwind</text>
+    </g>
+    <g class="fb" style="animation:pop .7s cubic-bezier(.34,1.56,.64,1) 0.7s both">
+      <rect x="269" y="318" width="54" height="28" rx="14" fill="#FFE6F1" stroke="#FFD1E6" stroke-width="1.5"/>
+      <text class="sans" x="296" y="336.32" font-size="12" font-weight="600" fill="#C21E66" text-anchor="middle">Redux</text>
+    </g>
+    <g class="fb" style="animation:pop .7s cubic-bezier(.34,1.56,.64,1) 0.7s both">
+      <rect x="329" y="318" width="47" height="28" rx="14" fill="#FFE6F1" stroke="#FFD1E6" stroke-width="1.5"/>
+      <text class="sans" x="352.5" y="336.32" font-size="12" font-weight="600" fill="#C21E66" text-anchor="middle">i18n</text>
+    </g>
+    <g class="fb" style="animation:pop .7s cubic-bezier(.34,1.56,.64,1) 0.8s both">
+      <rect x="382" y="318" width="47" height="28" rx="14" fill="#FFE6F1" stroke="#FFD1E6" stroke-width="1.5"/>
+      <text class="sans" x="405.5" y="336.32" font-size="12" font-weight="600" fill="#C21E66" text-anchor="middle">GSAP</text>
+    </g>
+    <g class="fb" style="animation:pop .7s cubic-bezier(.34,1.56,.64,1) 0.9s both">
+      <rect x="435" y="318" width="109" height="28" rx="14" fill="#FFE6F1" stroke="#FFD1E6" stroke-width="1.5"/>
+      <text class="sans" x="489.5" y="336.32" font-size="12" font-weight="600" fill="#C21E66" text-anchor="middle">Framer Motion</text>
+    </g>
+  </g>
+</svg>
